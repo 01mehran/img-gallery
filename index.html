@@ -9,20 +9,16 @@
     <link rel="stylesheet" href="style.css" />
     <!-- title -->
     <title>Image Gallery</title>
+    <!-- js -->
+    <script src="./main.js" defer></script>
   </head>
   <body>
     <main>
       <section class="selected-img">
-        <img src="./images/img-2.jpg" alt="iranian palace" />
+        <img alt="iranian palace" id="selected-img" />
       </section>
 
-      <section class="img-list">
-        <img src="./images/img-1.jpg" alt="iranian palace" />
-        <img src="./images/img-2.jpg" alt="iranian palace" />
-        <img src="./images/img-3.jpg" alt="iranian palace" />
-        <img src="./images/img-4.jpg" alt="iranian palace" />
-        <img src="./images/img-5.jpg" alt="iranian palace" />
-      </section>
+      <section class="img-list" id="img-list"></section>
     </main>
   </body>
 </html>
