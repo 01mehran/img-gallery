@@ -42,4 +42,18 @@ main {
   height: 100%;
   width: 100%;
   object-fit: cover;
+  z-index: -1;
+}
+
+.image-animate {
+  opacity: 0.5;
+  animation: image-animate 0.7s ease-in-out forwards;
+  transform: translate(15px, 0);
+}
+
+@keyframes image-animate {
+  100% {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
 }

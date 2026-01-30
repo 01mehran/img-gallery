@@ -33,6 +33,11 @@ locations.forEach((location) => {
 
   img.addEventListener("click", () => {
     selectedImg.src = location.src;
+    selectedImg.classList.add("image-animate");
+
+    setTimeout(() => {
+      selectedImg.classList.remove("image-animate");
+    }, 1000);
   });
 
   imagesList.appendChild(img);
