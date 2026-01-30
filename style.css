@@ -60,3 +60,7 @@ main {
     transform: translate(0, 0);
   }
 }
+
+::-webkit-scrollbar {
+  scrollbar-width: none;
+}
