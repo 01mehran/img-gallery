@@ -37,7 +37,7 @@ locations.forEach((location) => {
 
     setTimeout(() => {
       selectedImg.classList.remove("image-animate");
-    }, 1000);
+    }, 500);
   });
 
   imagesList.appendChild(img);
