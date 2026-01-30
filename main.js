@@ -31,6 +31,10 @@ locations.forEach((location) => {
   img.src = location.src;
   img.alt = "iranian-palace";
 
+  img.addEventListener("click", () => {
+    selectedImg.src = location.src;
+  });
+
   imagesList.appendChild(img);
 });
 
